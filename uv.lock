@@ -542,8 +542,8 @@ wheels = [
 ]
 
 [[package]]
-name = "mastr-mcp-server"
-version = "1.0.0"
+name = "c8y-mastr-mcp-server"
+version = "1.0.1"
 source = { editable = "." }
 dependencies = [
     { name = "mcp" },

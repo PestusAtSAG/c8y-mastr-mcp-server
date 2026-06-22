@@ -1,18 +1,18 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.UliRCS/mastr-mcp-server",
+  "name": "io.github.UliRCS/c8y-mastr-mcp-server",
   "title": "MaStR MCP Server",
   "description": "MCP server for the German Marktstammdatenregister (MaStR) energy market register",
   "version": "1.0.1",
-  "websiteUrl": "https://github.com/UliRCS/mastr-mcp-server",
+  "websiteUrl": "https://github.com/UliRCS/c8y-mastr-mcp-server",
   "repository": {
-    "url": "https://github.com/UliRCS/mastr-mcp-server",
+    "url": "https://github.com/UliRCS/c8y-mastr-mcp-server",
     "source": "github"
   },
   "packages": [
     {
       "registryType": "pypi",
-      "identifier": "mastr-mcp-server",
+      "identifier": "c8y-mastr-mcp-server",
       "version": "1.0.1",
       "runtimeHint": "python",
       "transport": {

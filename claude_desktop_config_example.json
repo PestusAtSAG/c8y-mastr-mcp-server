@@ -4,7 +4,7 @@
       "command": "uv",
       "args": [
         "run",
-        "--directory", "C:\\Users\\DEIN_USER\\mastr-mcp-server",
+        "--directory", "C:\\Users\\DEIN_USER\\c8y-mastr-mcp-server",
         "mastr_mcp_server.py"
       ]
     }

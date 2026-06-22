@@ -167,7 +167,7 @@ def fetch_public_json(url: str) -> dict:
     """Fetch a MaStR public JSON endpoint with date normalization."""
     headers = {
         "Accept": "application/json, text/javascript, */*; q=0.01",
-        "User-Agent": "mastr-mcp-server/0.1 (+https://www.marktstammdatenregister.de)",
+        "User-Agent": "c8y-mastr-mcp-server/0.1 (+https://www.marktstammdatenregister.de)",
         "X-Requested-With": "XMLHttpRequest",
     }
     resp = requests.get(url, headers=headers, timeout=60)
