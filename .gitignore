@@ -1,5 +1,6 @@
 # Credentials
 .env
+.env-ms
 
 # Python
 __pycache__/

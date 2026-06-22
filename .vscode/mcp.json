@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "mastr": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory", "/home/apes/dev/workspace/c8y-mastr-mcp-server",
+        "mastr_mcp_server.py"
+      ]
+    }
+  }
+}

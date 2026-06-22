@@ -1,0 +1,26 @@
+{
+  "apiVersion": "2",
+  "name": "c8y-mastr-mcp-server",
+  "key": "c8y-mastr-mcp-server-application-key",
+  "version": "{VERSION}",
+  "type": "MICROSERVICE",
+  "provider": {
+    "name": "Alexander Pester"
+  },
+  "isolation": "{ISOLATION}",
+  "requiredRoles": [],
+  "livenessProbe": {
+    "httpGet": {
+      "path": "/health"
+    }
+  },
+  "exposeMcpServers": [
+    {
+      "name": "c8y-mastr-mcp-server",
+      "description": "MCP server for the German Marktstammdatenregister (MaStR) energy market register",
+      "url": "/service/c8y-mastr-mcp-server/mcp",
+      "type": "http",
+      "sendAuthentication": false
+    }
+  ]
+}
